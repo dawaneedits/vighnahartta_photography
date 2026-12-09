@@ -3,215 +3,297 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Photography Portfolio</title>
+    <title>Vighnahartta Photography | Wedding &amp; Pre-Wedding Photography and Films</title>
+    <meta name="description" content="Vighnahartta Photography by Amit Waghmare: wedding, pre-wedding, engagement and event photography with cinematic videos. See the portfolio, compare packages and book on WhatsApp.">
+    <meta name="theme-color" content="#0c0b09">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vighnahartta Photography">
+    <meta property="og:description" content="Wedding, pre-wedding and event photography with cinematic videos.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Photographer",
+        "name": "Vighnahartta Photography",
+        "founder": "Amit Waghmare",
+        "telephone": "+919890597871",
+        "email": "vighnaharttaphotography@gmail.com",
+        "sameAs": ["https://www.instagram.com/vighnahartta_photography"]
+    }
+    </script>
 </head>
 <body>
 
-    <header>
-        <div class="logo">Vighnahartta photography</div>
-        <nav>
-            <div class="hamburger-menu" id="hamburger-menu">
-                &#9776; </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+        <a href="#home" class="logo">Vighnahartta Photography</a>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-list">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="site-nav" aria-label="Main">
             <ul id="nav-list">
-                <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
                 <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#pricing">Packages</a></li>
                 <li><a href="#contact">Contact</a></li>
-                <li><a href="https://www.instagram.com/vighnahartta_photography?utm_source=qr" target="_blank" class="nav-insta-btn"><i class="fab fa-instagram"></i> Instagram</a></li>
+                <li><a href="https://www.instagram.com/vighnahartta_photography?utm_source=qr" target="_blank" rel="noopener" class="nav-insta"><i class="fab fa-instagram" aria-hidden="true"></i> Instagram</a></li>
             </ul>
         </nav>
     </header>
 
-   <section id="home">
-    <div class="home-content">
-        <h1>Welcome to My Photography Portfolio</h1>
-        <p>Capturing moments that last a lifetime</p>
-        <a href="#portfolio" class="explore-btn">Explore Our Work</a>
-    </div>
-</section>
+    <main id="main">
 
-<section id="about">
-    <h2>About Me</h2>
-    <div class="about-content">
-        <div class="about-photo">
-            <img src="about.jpg" alt="Photographer's Photo">
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <h1>Weddings you will want to relive.</h1>
+                    <p class="hero-lead">Photography and cinematic films for weddings, pre-wedding shoots, engagements and special events.</p>
+                    <div class="hero-actions">
+                        <a href="#portfolio" class="btn btn-gold">View portfolio</a>
+                        <a href="#pricing" class="btn btn-outline">See packages</a>
+                    </div>
+                </div>
+
+                <figure class="hero-arch">
+                    <img src="bg.jpg" alt="Bride and groom exchanging flower garlands under a floral wedding canopy" fetchpriority="high">
+                </figure>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about" id="about">
+            <div class="container about-grid">
+                <div class="about-photo">
+                    <img src="about.jpg" alt="Amit Waghmare holding a camera on a gimbal" loading="lazy">
+                </div>
+                <div class="about-copy">
+                    <h2>Amit Waghmare</h2>
+                    <p class="about-role">Photographer and filmmaker</p>
+                    <p>Hi, I'm Amit Waghmare, a passionate photographer. I capture moments to create memories that last forever. With over 5 years of experience in photography, I specialize in portraits, weddings, and landscapes.</p>
+                    <p>My work has been featured in various exhibitions and magazines. I believe every photograph tells a unique story, and I aim to bring out the beauty in every shot.</p>
+                    <a href="https://www.instagram.com/vighnahartta_photography" target="_blank" rel="noopener" class="btn btn-outline">
+                        <i class="fab fa-instagram" aria-hidden="true"></i> Follow on Instagram
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="section services" id="services">
+            <div class="container">
+                <h2 class="section-title">What we shoot</h2>
+                <ul class="service-list">
+                    <li>
+                        <h3>Weddings and haldi</h3>
+                        <p>Candid and traditional coverage of the ceremony, with photo, video and drone.</p>
+                    </li>
+                    <li>
+                        <h3>Pre-wedding shoots</h3>
+                        <p>Relaxed couple sessions at the location you pick, with a cinematic reel to share.</p>
+                    </li>
+                    <li>
+                        <h3>Engagements</h3>
+                        <p>Ring ceremonies and family moments, covered for both sides.</p>
+                    </li>
+                    <li>
+                        <h3>Birthdays and events</h3>
+                        <p>Photos and video for birthdays and special occasions.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO -->
+        <section class="section portfolio" id="portfolio">
+            <div class="container">
+                <h2 class="section-title">Portfolio</h2>
+                <p class="section-intro">Tap any photo to view it full screen.</p>
+
+                <div class="gallery" id="gallery">
+                    <button class="gallery-item" type="button"><img src="p1.jpg" alt="Couple holding hands on a hilltop terrace during a pre-wedding shoot" loading="lazy"></button>
+                    <button class="gallery-item" type="button"><img src="p2.jpg" alt="Groom and bride touching foreheads in a wedding portrait" loading="lazy"></button>
+                    <button class="gallery-item" type="button"><img src="p3.jpg" alt="Couple in traditional Maharashtrian wedding attire against a red brick wall" loading="lazy"></button>
+                    <button class="gallery-item" type="button"><img src="p4.jpg" alt="Couple embracing by the sea in white outfits" loading="lazy"></button>
+                    <button class="gallery-item" type="button"><img src="p5.jpg" alt="Bride and groom smiling at each other on the wedding stage" loading="lazy"></button>
+                    <button class="gallery-item" type="button"><img src="p6.jpg" alt="Couple in white sherwani and lavender saree under palm leaves" loading="lazy"></button>
+                    <button class="gallery-item" type="button"><img src="p7.jpg" alt="Couple with foreheads together in teal wedding outfits" loading="lazy"></button>
+                    <button class="gallery-item" type="button"><img src="p8.jpg" alt="Bride in gold jewellery and a brocade saree smiling softly" loading="lazy"></button>
+                    <button class="gallery-item" type="button"><img src="p9.jpg" alt="Couple in matching pink and red outfits looking at each other" loading="lazy"></button>
+                    <button class="gallery-item" type="button"><img src="p10.jpg" alt="Couple walking hand in hand in a garden, groom in a white vest and cap" loading="lazy"></button>
+                    <button class="gallery-item" type="button"><img src="p11.jpg" alt="Couple standing together by a window with soft curtains" loading="lazy"></button>
+                    <button class="gallery-item" type="button"><img src="p12.jpg" alt="Bridal portrait with a maang tikka and gold jewellery" loading="lazy"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section class="section pricing" id="pricing">
+            <div class="container">
+                <h2 class="section-title">Wedding packages</h2>
+                <p class="section-intro">Photography and videography packages. Tap Book on WhatsApp to send us your date and we will confirm availability.</p>
+
+                <div class="plans">
+
+                    <article class="plan">
+                        <h3>Standard</h3>
+                        <p class="plan-for">Haldi and wedding (2 days shoot)</p>
+                        <p class="plan-price">₹60,000/-</p>
+
+                        <h4>Photo</h4>
+                        <ul>
+                            <li>1 Photographer + 1 Videographer</li>
+                            <li>Candid &amp; Traditional Coverage</li>
+                            <li>1 Premium Album</li>
+                            <li>All Soft Copies (20 Edited Photos)</li>
+                        </ul>
+                        <h4>Video</h4>
+                        <ul>
+                            <li>Traditional Video (1 hour)</li>
+                            <li>Highlight Video (3 mins)</li>
+                            <li>32 GB Pen Drive</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block book-btn" data-package="Standard Wedding Package (₹60,000)">Book on WhatsApp</button>
+                    </article>
+
+                    <article class="plan plan-featured">
+                        <h3>Silver</h3>
+                        <p class="plan-for">Haldi and wedding</p>
+                        <p class="plan-price">₹80,000/-</p>
+
+                        <h4>Photo</h4>
+                        <ul>
+                            <li>2 Photographers + 1 Videographer</li>
+                            <li>1 Drone Camera Included</li>
+                            <li>Candid &amp; Traditional Coverage</li>
+                            <li>1 Premium Album (30 Pages, Matte Finish)</li>
+                            <li>3 Mix Page Velvet / Sparkle Paper</li>
+                            <li>Standard Cover Pad &amp; Bag</li>
+                            <li>All Soft Copies (20 Edited Photos)</li>
+                        </ul>
+                        <h4>Video</h4>
+                        <ul>
+                            <li>Traditional Video (1 hour)</li>
+                            <li>1 Cinematic Reel &amp; Invitation Card</li>
+                            <li>Cinematic Video</li>
+                            <li>64 GB Pen Drive</li>
+                        </ul>
+                        <button class="btn btn-gold btn-block book-btn" data-package="Silver Wedding Package (₹80,000)">Book on WhatsApp</button>
+                    </article>
+
+                    <article class="plan">
+                        <h3>Gold</h3>
+                        <p class="plan-for">Engagement, haldi and wedding (both sides)</p>
+                        <p class="plan-price">₹1,00,000/-</p>
+
+                        <h4>Photo</h4>
+                        <ul>
+                            <li>2 Photographers + 2 Videographers</li>
+                            <li>1 Drone Camera Included</li>
+                            <li>Candid &amp; Traditional Coverage</li>
+                            <li>2 Premium Albums (30 Pages, Matte Finish)</li>
+                            <li>3 Mix Page Velvet / Sparkle Paper</li>
+                            <li>Standard Cover Pad &amp; Bag</li>
+                            <li>All Soft Copies (20 Edited Photos)</li>
+                        </ul>
+                        <h4>Video</h4>
+                        <ul>
+                            <li>Traditional Video (2 hours)</li>
+                            <li>1 Cinematic Reel &amp; Invitation Card</li>
+                            <li>Cinematic Video</li>
+                            <li>64 GB Pen Drive</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block book-btn" data-package="Gold Wedding Package (₹1,00,000)">Book on WhatsApp</button>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <section class="section process" id="process">
+            <div class="container">
+                <h2 class="section-title">How booking works</h2>
+                <ol class="steps">
+                    <li>
+                        <h3>Message us</h3>
+                        <p>Pick a package and send your date on WhatsApp.</p>
+                    </li>
+                    <li>
+                        <h3>Confirm the date</h3>
+                        <p>We check availability and agree the details with you.</p>
+                    </li>
+                    <li>
+                        <h3>We shoot</h3>
+                        <p>Our team covers your event, candid and traditional.</p>
+                    </li>
+                    <li>
+                        <h3>You get your memories</h3>
+                        <p>Edited photos, films and albums as listed in your package.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <h2 class="section-title">Plan your event with us</h2>
+                <p class="section-intro">Weddings, engagements, birthdays, pre-wedding shoots and special events.</p>
+
+                <div class="contact-links">
+                    <a href="tel:+919890597871" class="contact-link">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        <span class="contact-label">Call us</span>
+                        <span class="contact-value">+91 9890597871</span>
+                    </a>
+                    <a href="https://wa.me/919890597871" target="_blank" rel="noopener" class="contact-link">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        <span class="contact-label">WhatsApp</span>
+                        <span class="contact-value">Chat with us</span>
+                    </a>
+                    <a href="mailto:vighnaharttaphotography@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">Send a mail</span>
+                    </a>
+                    <a href="https://www.instagram.com/vighnahartta_photography" target="_blank" rel="noopener" class="contact-link">
+                        <i class="fab fa-instagram" aria-hidden="true"></i>
+                        <span class="contact-label">Instagram</span>
+                        <span class="contact-value">Follow us</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span class="logo footer-logo">Vighnahartta Photography</span>
+            <p>&copy; <span id="year">2026</span> Vighnahartta Photography. All rights reserved.</p>
         </div>
-        <div class="about-info">
-            <h2> Amit Waghmare</h2>
-            <p>Hi, I'm Amit Waghmare, a passionate photographer. I capture moments to create memories that last forever. With over 5 years of experience in photography, I specialize in portraits, weddings, and landscapes.</p>
-            <p>My work has been featured in various exhibitions and magazines. I believe every photograph tells a unique story, and I aim to bring out the beauty in every shot.</p>
-            
-            <div class="about-socials">
-                <a href="https://www.instagram.com/vighnahartta_photography" target="_blank" class="about-insta-link">
-                    <i class="fab fa-instagram"></i> Follow on Instagram
-                </a>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="portfolio">
-    <h2>Portfolio</h2>
-    <div class="portfolio-gallery">
-        <div class="portfolio-item"><img src="p1.jpg" alt="Portfolio Item 1"></div>
-        <div class="portfolio-item"><img src="p2.jpg" alt="Portfolio Item 2"></div>
-        <div class="portfolio-item"><img src="p3.jpg" alt="Portfolio Item 3"></div>
-        <div class="portfolio-item"><img src="p4.jpg" alt="Portfolio Item 4"></div>
-        <div class="portfolio-item"><img src="p5.jpg" alt="Portfolio Item 5"></div>
-        <div class="portfolio-item"><img src="p6.jpg" alt="Portfolio Item 6"></div>
-        <div class="portfolio-item"><img src="p7.jpg" alt="Portfolio Item 7"></div>
-        <div class="portfolio-item"><img src="p8.jpg" alt="Portfolio Item 8"></div>
-        <div class="portfolio-item"><img src="p9.jpg" alt="Portfolio Item 9"></div>
-        <div class="portfolio-item"><img src="p10.jpg" alt="Portfolio Item 10"></div>
-        <div class="portfolio-item"><img src="p11.jpg" alt="Portfolio Item 11"></div>
-        <div class="portfolio-item"><img src="p12.jpg" alt="Portfolio Item 12"></div>
-    </div>
-</section>
-
-    <section id="pricing">
-        <h2>Wedding Packages</h2>
-        <p>Check out our special wedding photography and videography services. <span class="limited-tag">Limited Offer: Only 4 Days!</span></p>
-        <div class="pricing-plans">
-            
-            <div class="plan-box">
-                <span class="offer-badge">Limited Offer</span>
-                <h3>Standard Package</h3>
-                <p class="event-type">Haldi & Wedding (2 Days shoot)</p>
-                <div class="price-container">
-                    <span class="old-price">₹60,000/-</span>
-                    <span class="price">₹45,000/-</span>
-                </div>
-                
-                <div class="plan-details">
-                    <h4>Photo</h4>
-                    <ul>
-                        <li>1 Photographer + 1 Videographer</li>
-                        <li>Candid & Traditional Coverage</li>
-                        <li>1 Premium Album</li>
-                        <li>All Soft Copies (20 Edited Photos)</li>
-                    </ul>
-                    <h4>Video</h4>
-                    <ul>
-                        <li>Traditional Video (1 hour)</li>
-                        <li>Highlight Video (3 mins)</li>
-                        <li>32 GB Pen Drive</li>
-                    </ul>
-                </div>
-                <button class="book-btn" data-package="Standard Wedding Package (₹45,000)">Book Now</button>
-            </div>
-
-            <div class="plan-box featured">
-                <span class="offer-badge">Limited Offer</span>
-                <h3>Silver Package</h3>
-                <p class="event-type">Haldi & Wedding</p>
-                <div class="price-container">
-                    <span class="old-price">₹80,000/-</span>
-                    <span class="price">₹65,000/-</span>
-                </div>
-                
-                <div class="plan-details">
-                    <h4>Photo</h4>
-                    <ul>
-                        <li>2 Photographers + 1 Videographer</li>
-                        <li>1 Drone Camera Included</li>
-                        <li>Candid & Traditional Coverage</li>
-                        <li>1 Premium Album (30 Pages, Matte Finish)</li>
-                        <li>3 Mix Page Velvet / Sparkle Paper</li>
-                        <li>Standard Cover Pad & Bag</li>
-                        <li>All Soft Copies (20 Edited Photos)</li>
-                    </ul>
-                    <h4>Video</h4>
-                    <ul>
-                        <li>Traditional Video (1 hour)</li>
-                        <li>1 Cinematic Reel & Invitation Card</li>
-                        <li>Cinematic Video</li>
-                        <li>64 GB Pen Drive</li>
-                    </ul>
-                </div>
-                <button class="book-btn" data-package="Silver Wedding Package (₹65,000)">Book Now</button>
-            </div>
-
-            <div class="plan-box">
-                <span class="offer-badge">Limited Offer</span>
-                <h3>Gold Package</h3>
-                <p class="event-type">Engagement, Haldi & Wedding (Both Sides)</p>
-                <div class="price-container">
-                    <span class="old-price">₹1,00,000/-</span>
-                    <span class="price">₹90,000/-</span>
-                </div>
-                
-                <div class="plan-details">
-                    <h4>Photo</h4>
-                    <ul>
-                        <li>2 Photographers + 2 Videographers</li>
-                        <li>1 Drone Camera Included</li>
-                        <li>Candid & Traditional Coverage</li>
-                        <li>2 Premium Albums (30 Pages, Matte Finish)</li>
-                        <li>3 Mix Page Velvet / Sparkle Paper</li>
-                        <li>Standard Cover Pad & Bag</li>
-                        <li>All Soft Copies (20 Edited Photos)</li>
-                    </ul>
-                    <h4>Video</h4>
-                    <ul>
-                        <li>Traditional Video (2 hours)</li>
-                        <li>1 Cinematic Reel & Invitation Card</li>
-                        <li>Cinematic Video</li>
-                        <li>64 GB Pen Drive</li>
-                    </ul>
-                </div>
-                <button class="book-btn" data-package="Gold Wedding Package (₹90,000)">Book Now</button>
-            </div>
-
-        </div>
-    </section>
-
-   <section id="contact">
-    <h2>Contact Us</h2>
-    <p>Book your Wedding, Engagement, Birthday, Pre-Wedding or Special Event today.</p>
-
-    <div class="contact-links">
-
-        <a href="tel:+919890597871" class="contact-card">
-            <i class="fas fa-phone"></i>
-            <h3>Call Us</h3>
-            <p>+91 9890597871</p>
-        </a>
-
-        <a href="https://wa.me/919890597871" target="_blank" class="contact-card">
-            <i class="fab fa-whatsapp"></i>
-            <h3>WhatsApp</h3>
-            <p>Chat With Us</p>
-        </a>
-
-        <a href="mailto:vighnaharttaphotography@gmail.com" class="contact-card">
-            <i class="fas fa-envelope"></i>
-            <h3>Email</h3>
-            <p>Send Mail</p>
-        </a>
-
-        <a href="https://www.instagram.com/vighnahartta_photography" target="_blank" class="contact-card">
-            <i class="fab fa-instagram"></i>
-            <h3>Instagram</h3>
-            <p>Follow Us</p>
-        </a>
-
-    </div>
-</section>
-
-    <div id="lightbox" class="lightbox-overlay">
-        <span class="lightbox-close">&times;</span>
-        <img class="lightbox-content" id="lightbox-img" src="" alt="Enlarged view">
-    </div>
-
-    <footer>
-        <p>&copy; 2024 Photography Portfolio | All rights reserved.</p>
-       
     </footer>
 
-    <!-- Fixed the script source name here from scripts.js to script.js -->
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+        <button class="lb-btn lb-close" id="lb-close" aria-label="Close viewer">&times;</button>
+        <button class="lb-btn lb-prev" id="lb-prev" aria-label="Previous photo">&#10094;</button>
+        <img class="lb-img" id="lb-img" src="" alt="">
+        <button class="lb-btn lb-next" id="lb-next" aria-label="Next photo">&#10095;</button>
+        <p class="lb-count" id="lb-count"></p>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
